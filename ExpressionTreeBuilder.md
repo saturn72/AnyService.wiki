@@ -3,7 +3,7 @@ When the expression is illegal it returns null.
 
 Important notes:
 * Property name must be on the left side of the binary expression
-* Whenever you want to use the chars: ' ', '-', '+', '=', '>', '<', '&', '|' and other logical condition characters, you must escape the value of the string using '\"'
+* Whenever you want to use the chars represented by the `\W` regular expression (' ', '-', '+', '=', '>', '<', '&', '|' and others), you must escape the value of the string using `\"`
 
 The full supported logic is located on `ExpressionTreeBuilderTests` class.
 
