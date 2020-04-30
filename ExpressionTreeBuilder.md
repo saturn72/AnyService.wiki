@@ -15,7 +15,7 @@ The full supported logic is located on `ExpressionTreeBuilderTests` class.
 * `"id == 2  value1 ==32"` missing evaluation
 * `"\"this-is-id\" == id"` property name must be located on the left side of the expression
 
-### legal Expressions  
+### Legal Expressions  
 * `"id == \"this-is-id\""` returns `"x => (x.Id == \"this-is-id\")"`
 * `"id == 2", "x => (x.Id == \"2\")"`
 * `"(id == 2 || numericvalue <3 && stringValue ==a)"` returns `"x => ((x.Id == \"2\") OrElse ((x.NumericValue < 3) AndAlso (x.StringValue == \"a\")))"`
