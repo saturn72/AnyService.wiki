@@ -1,4 +1,3 @@
-## Read All
 Read all api call must get pagination data in general and `Pagination<>.Query` in particular. Note that the `Pagination<>.Query` is used to query database there for if missing - `BadRequest` is returned.
 
 Pseudo Code of `GetAll`:
@@ -17,7 +16,7 @@ __Lifecycle queries__
 __Entity queries__
 * `__public` - returned all public entities (only if entity implements `IPublishable`)
 
-#### Create your own queries
+### Create your own queries
 Reserved queries are implemented using `IReadOnlyDictionary<>` where `Key` is your `Pagination<>.Query` and `Value` is the `Func` executed on current entity's collection in database.
 
 To add inject queries to `anyservice` runtime, Set the value of `AnyServiceConfig.GetAllQueries` for globally. You may override specific entity's queries by set the value of `EntityConfigRecord.GetAllQueries`
