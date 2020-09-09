@@ -19,7 +19,8 @@ To set an entity as auditable, it must inherit from one of the following interfa
 
 ##### Turn on/off an audit 
 Audit may makes the traffic to the persistency layer expensive. It can be deactivate entirely, per entity and or per audit type
-* To deactivate audit entirey on server level, set the `AuditSettings.Active` property to `false`
-* To deactivate per audit type on *server level*, set the values of `AuditSettings.AuditRules` in `AnyServiceConfig`'s to false (by audit type)
-* To deactivate per audit type on *entity level*, set the values of `AuditSettings.AuditRules` in entity's `EntityConfigRecord` to false (by audit type)
-*Note*: entity `AuditRules` overrides server level's
+* To deactivate audit entirey on **server level**, set the `AuditSettings.Active` property to `false`
+* To deactivate per audit type on **server level**, set the values of `AuditSettings.AuditRules` in `AnyServiceConfig`'s to `false` (by audit type)
+* To deactivate per audit type on **entity level**, set the values of `AuditSettings.AuditRules` in entity's `EntityConfigRecord` to `false` (by audit type)
+
+**Note**: Server level's `AuditRules` are overriden by entity's `AuditRules`
