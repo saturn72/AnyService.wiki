@@ -12,7 +12,7 @@ To set an entity as auditable, it must inherit from one of the following interfa
 * `IReadableAudit`
 * `IUpdatableAudit`
 * `IDeletableAudit`
-* `IFullAudit` - this one contains all audit types
+* `IFullAudit` - Contains all audit types
 
 #### `AuditSettings`
 `AuditSettings` configures how audit is handled and is configured by settings the `AuditSettings` property in `AnyServiceConfig`.
