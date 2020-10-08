@@ -32,7 +32,8 @@ Parent (`AggregatedRoot`) creation is created **without** its child elements (th
 This due to the logic required to be executed during entity creation (`ICrudValidator`, `IModelPreparar` etc.). 
 
 ### Read
-To minimize the overhead of constructing aggregate root entity, by default child properties are not returned. Still you may fetch these by adding them to the method call you perform (to the endpoint and/or to used `AnyService` component)
+To minimize the overhead of constructing aggregate root entity, by default child properties are not returned. Still you may fetch these by adding them to the method call you perform (to the endpoint and/or to used `AnyService` component).
+To return all aggregated by default, set the value of `AnyServiceConfig.AggregationSetting.AlwaysGetAggregated` to `true`.
 
 ### Update
 Like creation, Update flow impact the parent entity while excludes any navigation properties with `AggregatedAttribute`.
@@ -41,4 +42,4 @@ Like creation, Update flow impact the parent entity while excludes any navigatio
 Mapping child to parent is done using `__map` endpoint. See codebase for final version/names.
 
 ### Delete
-Parent entity deletion is performed by calling the main endpoint using `DELETE` `HttpMethod` or `ICrudService.Delete` method. by default child entities are not deleted. This may be modified by setting `AnyServiceConfig.AggregationSetting.DeleteAggregatedOnRootDeletion` to true.
+Parent entity deletion is performed by calling the main endpoint using `DELETE` `HttpMethod` or `ICrudService.Delete` method. by default child entities are not deleted. This may be modified by setting `AnyServiceConfig.AggregationSetting.DeleteAggregatedOnRootDeletion` to `true`.
