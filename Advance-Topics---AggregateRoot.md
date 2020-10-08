@@ -38,7 +38,7 @@ To minimize the overhead of constructing aggregate root entity, by default child
 Like creation, Update flow impact the parent entity while excludes any navigation properties with `AggregatedAttribute`.
 
 ### Add and remove Aggregated (Child) entities to `AggregateRoot` entity
-sssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+Mapping child to parent is done using `__map` endpoint. See codebase for final version/names.
 
 ### Delete
-TBD
+Parent entity deletion is performed by calling the main endpoint using `DELETE` `HttpMethod` or `ICrudService.Delete` method. by default child entities are not deleted. This may be modified by setting `AnyServiceConfig.AggregationSetting.DeleteAggregatedOnRootDeletion` to true.
