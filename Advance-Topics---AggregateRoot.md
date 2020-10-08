@@ -23,15 +23,20 @@ public class Category : IDomainEntity
 }
 ```
 
+When entity's property is attributed with `AggregateAttribute`, behaind the scene, `AnyService` binds the generic aggregation patterns to it (via the matching `EntityConfigRecord`s).
+ 
 ## CRUD operations on `AggregateRoot` Entity
 
 ### Create
+Parent (`AggregatedRoot`) creation is created **without** its child elements (the aggregated).
+This due to the logic required to be executed during entity creation (`ICrudValidator`, `IModelPreparar` etc.). 
+
 TBD
 ### Read
 TBD
 ### Update
 TBD
-### Delete
-TBD
 ### Add Aggregated (Child) entities to `AggregateRoot` entity
+TBD
+### Delete
 TBD
