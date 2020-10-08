@@ -43,3 +43,7 @@ Mapping child to parent is done using `__map` endpoint. See codebase for final v
 
 ### Delete
 Parent entity deletion is performed by calling the main endpoint using `DELETE` `HttpMethod` or `ICrudService.Delete` method. by default child entities are not deleted. This may be modified by setting `AnyServiceConfig.AggregationSetting.DeleteAggregatedOnRootDeletion` to `true`.
+
+### Orphan Entities Deletion
+You may run recuring task to delete all orphan entities that have no map to parent entity.
+Set the values of `AnyServiceConfig.AggregationSetting.DeleteOrphansInBackground` to `true`. See codebase for `AggregationSetting` other properties.
