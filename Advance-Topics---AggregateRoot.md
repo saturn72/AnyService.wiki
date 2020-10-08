@@ -31,12 +31,14 @@ When entity's property is attributed with `AggregateAttribute`, behaind the scen
 Parent (`AggregatedRoot`) creation is created **without** its child elements (the aggregated).
 This due to the logic required to be executed during entity creation (`ICrudValidator`, `IModelPreparar` etc.). 
 
-TBD
 ### Read
-TBD
+To minimize the overhead of constructing aggregate root entity, by default child properties are not returned. Still you may fetch these by adding them to the method call you perform (to the endpoint and/or to used `AnyService` component)
+
 ### Update
-TBD
-### Add Aggregated (Child) entities to `AggregateRoot` entity
-TBD
+Like creation, Update flow impact the parent entity while excludes any navigation properties with `AggregatedAttribute`.
+
+### Add and remove Aggregated (Child) entities to `AggregateRoot` entity
+sssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+
 ### Delete
 TBD
